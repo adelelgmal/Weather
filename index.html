@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <link rel="icon" href="" />
+    <meta name="description" content="" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body data-bs-spy="scroll" data-bs-target="#navbar-example">
+    <nav
+      class="navbar navbar-expand-lg navbar-light text-white "
+      id="navbar-example"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="fa-solid fa-cloud text-white-50 fs-3"></i>
+          Weather</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link p-lg-3 active" aria-current="page" href="#Home"
+                ><span>Home</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link p-lg-3" href="#about"><span>News</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link p-lg-3" href="#services"
+                ><span>Live camera</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link p-lg-3" href="#portfolio"
+                ><span>Photo</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link p-lg-3" href=""
+                ><span>Contact</span></a
+              >
+            </li>
+           
+            
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="Weather">
+      <div class="container">
+        <form class="find-location position-relative d-flex justify-content-center my-5 pt-5">
+        
+          <input
+            type="text"
+            class="form-control position-relative p-3 rounded-5"
+            placeholder="Find your location..."
+            id="search"
+          />
+          <button type="button" class="btn position-absolute end-0 p-3 px-5   rounded-5 btn-info">Find</button>
+        </form>
+        <div class="row rowHtml g-2">
+          
+        </div>
+      </div>
+    </section>
+
+    <div class="container text-center  ">
+      
+      <div class="mt-5 pt-5 mx-auto text-center">
+            <ul class="list-unstyled d-flex justify-content-center  fs-3 text-center gap-4 ps-4">
+              <li><a href="" class="text-white"><i class="fa-brands fa-facebook"></i></a></li>
+              <li><a href="" class="text-white"><i class="fa-brands fa-twitter"></i></a></li>
+              <li><a href="" class="text-white"><i class="fa-brands fa-google"></i></a></li>
+              <li><a href="" class="text-white"><i class="fa-brands fa-github"></i></a></li>
+            </ul>
+          </div>
+      <p>Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+
+    </div>
+
+    <script src="./Js/bootstrap.bundle.min.js"></script>
+    <script src="./Js/main.js"></script>
+  </body>
+</html>
